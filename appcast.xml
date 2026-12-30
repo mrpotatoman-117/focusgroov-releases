@@ -1,0 +1,40 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>FocusGroov</title>
+        <item>
+            <title>0.20.0</title>
+            <pubDate>Thu, 31 Dec 2026 03:11:03 +0530</pubDate>
+            <sparkle:version>155</sparkle:version>
+            <sparkle:shortVersionString>0.20.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[
+The first version made for testers: beta access (B1 to B4), built on 28 Dec on the branch
+`beta-access` and brought into `stage-2` at the founder's word of 31 Dec.
+
+### Added
+
+- Beta builds (B1 to B4). Built with `FG_BETA=1`, the app asks for a key that our server
+  has accepted, after the terms have been agreed. It checks the key once a day and runs
+  14 days without a connection. A lock never ends a session, and the history is untouched.
+- Updates in beta builds. The app looks for a new version once a day, shows what is new
+  and installs it on a yes. "Check for updates…" is in the menu.
+- The server for the beta (`server/`): the sign-up page, the terms and the privacy page,
+  the founder's page for releasing waves and switching a key off, and the licence call.
+- `app/release.sh` makes a signed disk image, the update feed and the notes, and
+  publishes nothing.
+
+### Changed
+
+- The Access card in a beta build names the key check and the update check as the two
+  things sent besides the weather. A plain build's card is as it was.
+- In a beta build each Crew card shows its session's kind of work alone (a laptop, an
+  easel, a book, an anvil, a plant), with no character beside it. A plain build's cards
+  are as they were.
+
+]]></description>
+            <enclosure url="https://github.com/mrpotatoman-117/focusgroov-releases/releases/download/v0.20.0/FocusGroov-0.20.0.dmg" length="5154942" type="application/octet-stream" sparkle:edSignature="TppRqM+d5nOOvoTA3TISCloT4OoOqY0s+Wt9PO4a8V/A7ift/0JkmDfelBb7TEntSkeqYUsBqiyaJWgDlBlfBg=="/>
+        </item>
+    </channel>
+</rss>
